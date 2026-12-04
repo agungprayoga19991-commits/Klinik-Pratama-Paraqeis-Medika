@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klinik Pratama Paraqeis Medika | Klinik Keluarga di Bekasi Timur</title>
+<meta name="description" content="Klinik Pratama Paraqeis Medika di Duren Jaya, Bekasi Timur. Pemeriksaan kesehatan anak sampai lansia, praktik dua sesi setiap hari Senin sampai Sabtu.">
+<meta name="theme-color" content="#0A3F44">
+<meta property="og:title" content="Klinik Pratama Paraqeis Medika">
+<meta property="og:description" content="Klinik keluarga di Duren Jaya, Bekasi Timur. Praktik pagi dan sore, Senin sampai Sabtu.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "Klinik Pratama Paraqeis Medika",
+  "telephone": "+62-821-1111-2310",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Pahlawan No.75, RT.003/RW.007, Duren Jaya",
+    "addressLocality": "Bekasi Timur, Kota Bekasi",
+    "addressRegion": "Jawa Barat",
+    "postalCode": "17111",
+    "addressCountry": "ID"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -6.2332838, "longitude": 107.0283894 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Saturday"], "opens": "07:00", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "15:30", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:00", "closes": "11:30" }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --ink:#0F2A2E;
+  --muted:#4A6165;
+  --muted-2:#3F575B;
+  --ground:#F5F8F7;
+  --band:#E6EFED;
+  --line:#D5E1DF;
+  --teal:#0E6A6D;
+  --teal-deep:#0A3F44;
+  --teal-darker:#06292D;
+  --amber:#F2B84B;
+  --amber-hover:#FFD27A;
+  --mint:#DDEFEC;
+  --sand:#FCEBC8;
+  --display:'Space Grotesk',Inter,system-ui,sans-serif;
+  --body:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding-left:24px;padding-right:24px}
+section[id]{scroll-margin-top:72px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:10;background:var(--teal-deep);border-bottom:1px solid rgba(255,255,255,.12)}
+.site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand-name{font-family:var(--display);font-weight:600;font-size:18px;line-height:1.2}
+.brand-name small{display:block;font-family:var(--body);font-weight:400;font-size:13px;color:#BFDCDA}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+.nav a.link{color:#D6ECEA;text-decoration:none;font-weight:500;font-size:15px;padding:12px 4px}
+.nav a.link:hover{color:#fff}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;transition:background .15s ease}
+.btn-amber{background:var(--amber);color:var(--teal-deep)}
+.btn-amber:hover{background:var(--amber-hover)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-sm{min-height:44px;padding:0 20px;font-size:15px;border-radius:10px;font-variant-numeric:tabular-nums}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:var(--teal-deep);color:#fff}
+.hero-ecg{position:absolute;left:0;right:0;bottom:56px;width:100%;height:200px}
+.hero .wrap{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-top:72px;padding-bottom:128px}
+.hero-copy{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.pill{align-self:flex-start;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.1);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-.025em;text-wrap:balance}
+.hero-lead{font-size:19px;line-height:1.6;color:#C9E3E1;max-width:540px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+
+.today-card{flex:1 1 360px;max-width:460px;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.today-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.status{display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.status.open{background:#DDF1E5;color:#1B6B43}
+.status.closed{background:#FBE5D6;color:#8A3B12}
+.today-times{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.25;font-variant-numeric:tabular-nums}
+.track{position:relative;height:12px;background:#E3ECEA;border-radius:6px}
+.track.thin{height:10px;background:#CFDDDA;border-radius:5px}
+.seg{position:absolute;top:0;bottom:0;border-radius:inherit;background:var(--teal)}
+.now-marker{position:absolute;top:-5px;bottom:-5px;width:3px;border-radius:2px;background:#C2410C}
+.axis{display:flex;justify-content:space-between;margin-top:8px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.today-note{font-size:15px;color:var(--muted);padding-top:12px;border-top:1px solid #E3ECEA}
+
+/* Fact strip */
+.facts-wrap{margin-top:-56px;position:relative}
+.facts{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 32px;display:flex;flex-wrap:wrap;gap:24px 40px;box-shadow:0 12px 32px rgba(10,63,68,.08)}
+.fact{flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:2px}
+.fact strong{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.2;color:var(--teal);font-variant-numeric:tabular-nums}
+.fact span{font-size:14px;color:var(--muted)}
+
+/* Sections */
+.section{padding-top:96px;padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.section-head{display:flex;flex-direction:column;gap:12px;max-width:640px}
+h2.title{font-family:var(--display);font-weight:600;font-size:clamp(30px,4vw,40px);line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+.section-head p{color:var(--muted);font-size:18px}
+
+.cards{display:flex;flex-wrap:wrap;gap:24px}
+.card{flex:1 1 300px;min-width:0;background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:16px;transition:box-shadow .2s ease,transform .2s ease}
+.card:hover{box-shadow:0 12px 32px rgba(10,63,68,.12);transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.icon{width:56px;height:56px;border-radius:16px;background:var(--mint);display:flex;align-items:center;justify-content:center}
+.icon.warm{background:var(--sand)}
+.card h3{font-family:var(--display);font-weight:600;font-size:24px}
+.card p{color:var(--muted)}
+
+/* Hours */
+.hours{background:var(--band)}
+.hours .wrap{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-start;padding-top:88px;padding-bottom:88px}
+.hours-copy{flex:1 1 300px;max-width:400px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.hours-copy p{color:var(--muted-2);font-size:17px}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:8px;font-size:14px;color:var(--muted-2)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{display:inline-block;border-radius:4px;background:var(--teal);width:20px;height:8px}
+.legend i.mark{width:3px;height:14px;border-radius:2px;background:#C2410C}
+.hours-list{flex:2 1 520px;min-width:0;display:flex;flex-direction:column;gap:4px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:14px 16px;border-radius:10px}
+.row.today{background:#fff;box-shadow:0 0 0 1px #BFD0CD}
+.row .day{flex:0 0 84px;font-weight:600}
+.row .bar{flex:1 1 200px;min-width:0}
+.row .time{flex:0 0 200px;font-size:15px;color:var(--muted-2);font-variant-numeric:tabular-nums}
+
+/* Location */
+.location .wrap{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:stretch;padding-top:96px;padding-bottom:96px}
+.loc-info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:32px}
+.loc-info .head{display:flex;flex-direction:column;gap:12px}
+.dl{margin:0;display:flex;flex-direction:column}
+.dl div{display:flex;flex-direction:column;gap:2px;padding:18px 0;border-top:1px solid var(--line)}
+.dl div:last-child{border-bottom:1px solid var(--line)}
+.dl dt{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.dl dd{margin:0;font-size:18px}
+.loc-panel{flex:1 1 380px;min-width:0;background:var(--teal-deep);color:#fff;border-radius:20px;padding:40px;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.loc-panel svg{max-width:100%;height:auto}
+.loc-panel h3{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.2}
+.loc-panel .coords{color:#C9E3E1;font-size:15px;font-variant-numeric:tabular-nums}
+.loc-action{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+
+/* Footer */
+.site-footer{background:var(--teal-darker);color:#B5D3D0}
+.site-footer .wrap{padding-top:56px;padding-bottom:32px;display:flex;flex-direction:column;gap:40px}
+.foot-cols{display:flex;flex-wrap:wrap;gap:32px 48px}
+.foot-col{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.foot-col.first{flex-basis:280px;gap:12px}
+.foot-col strong{color:#fff;font-weight:600}
+.foot-brand{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:600;font-size:18px;color:#fff}
+.foot-bottom{padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:13px}
+.nums{font-variant-numeric:tabular-nums}
+
+@media (max-width:640px){
+  .hero .wrap{padding-top:48px;padding-bottom:112px;gap:40px}
+  .section{padding-top:72px;padding-bottom:64px}
+  .loc-panel{padding:28px}
+  .facts{padding:24px}
+  .today-times{font-size:24px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#atas">
+      <svg width="40" height="40" viewBox="0 0 40 40" role="img" aria-label="Logo Paraqeis Medika">
+        <rect width="40" height="40" rx="10" fill="#F2B84B"></rect>
+        <path d="M20 10v20M10 20h20" stroke="#0A3F44" stroke-width="5" stroke-linecap="round" fill="none"></path>
+      </svg>
+      <span class="brand-name">Paraqeis Medika<small>Klinik Pratama</small></span>
+    </a>
+    <nav class="nav" aria-label="Menu utama">
+      <a class="link" href="#layanan">Layanan</a>
+      <a class="link" href="#jam">Jam praktik</a>
+      <a class="link" href="#lokasi">Lokasi</a>
+      <a class="btn btn-amber btn-sm" href="tel:+6282111112310">0821-1111-2310</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="atas">
+    <svg class="hero-ecg" viewBox="0 0 1360 200" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 110 H260 L290 110 L315 50 L345 170 L372 80 L392 110 H700 L730 110 L755 40 L790 180 L818 76 L838 110 H1130 L1160 110 L1185 62 L1215 156 L1240 90 L1260 110 H1360" fill="none" stroke="#17595E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
+    </svg>
+    <section class="wrap">
+      <div class="hero-copy">
+        <div class="pill">Duren Jaya, Bekasi Timur</div>
+        <h1>Perawatan yang dekat, untuk seluruh keluarga</h1>
+        <p class="hero-lead">Klinik Pratama Paraqeis Medika melayani pemeriksaan kesehatan untuk anak sampai lansia, dua sesi setiap hari dari Senin sampai Sabtu.</p>
+        <div class="btn-row">
+          <a class="btn btn-amber" href="https://www.google.com/maps/place/Klinik+Pratama+Paraqeis+Medika/@-6.2332838,107.0258145,17z" target="_blank" rel="noopener">Lihat rute di Google Maps</a>
+          <a class="btn btn-ghost" href="#jam">Cek jam praktik</a>
+        </div>
+      </div>
+
+      <div class="today-card" aria-live="polite">
+        <div class="today-top">
+          <span class="eyebrow">Hari ini, <span id="today-name">Senin</span></span>
+          <span class="status closed" id="status-pill">Tutup</span>
+        </div>
+        <div class="today-times" id="today-times">07.00–12.00 · 15.30–21.00</div>
+        <div>
+          <div class="track" id="today-track"></div>
+          <div class="axis"><span>07.00</span><span>14.00</span><span>21.00</span></div>
+        </div>
+        <div class="today-note" id="status-detail"></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap facts-wrap">
+    <div class="facts">
+      <div class="fact"><strong>Senin–Sabtu</strong><span>Hari praktik setiap minggu</span></div>
+      <div class="fact"><strong>2 sesi</strong><span>Pagi dan sore setiap hari</span></div>
+      <div class="fact"><strong>21.00</strong><span>Sesi sore berakhir malam hari</span></div>
+      <div class="fact"><strong>Semua usia</strong><span>Dari anak kecil sampai lansia</span></div>
+    </div>
+  </div>
+
+  <section id="layanan" class="wrap section">
+    <div class="section-head">
+      <div class="kicker">Layanan</div>
+      <h2 class="title">Satu klinik untuk seluruh keluarga</h2>
+      <p>Pasien datang dari berbagai usia. Dokter memeriksa langsung di klinik, tanpa perlu berpindah tempat.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#0E6A6D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7v18M7 16h18"></path><circle cx="16" cy="16" r="12"></circle></svg>
+        </div>
+        <h3>Pemeriksaan umum</h3>
+        <p>Konsultasi dan pemeriksaan dokter untuk keluhan kesehatan sehari-hari orang dewasa.</p>
+      </article>
+      <article class="card">
+        <div class="icon warm">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#8A5A00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="10" r="5"></circle><path d="M6 27c0-6 4.5-10 10-10s10 4 10 10"></path></svg>
+        </div>
+        <h3>Kesehatan anak</h3>
+        <p>Pemeriksaan untuk bayi dan anak kecil, dengan antrean yang tertata supaya orang tua tidak menunggu terlalu lama.</p>
+      </article>
+      <article class="card">
+        <div class="icon">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#0E6A6D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 27s-10-6-10-14a6 6 0 0 1 10-4 6 6 0 0 1 10 4c0 8-10 14-10 14z"></path></svg>
+        </div>
+        <h3>Orang tua dan lansia</h3>
+        <p>Pemeriksaan dan konsultasi untuk keluhan yang sering dialami di usia lanjut.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="jam" class="hours">
+    <div class="wrap">
+      <div class="hours-copy">
+        <div class="kicker">Jam praktik</div>
+        <h2 class="title">Datang pagi atau sore</h2>
+        <p>Dua sesi setiap hari. Pada hari Jumat, sesi pagi selesai lebih awal pukul 11.30. Hari Minggu klinik tutup.</p>
+        <div class="legend">
+          <span><i></i>Sesi praktik</span>
+          <span><i class="mark"></i>Waktu sekarang</span>
+        </div>
+      </div>
+      <div class="hours-list" id="hours-list"></div>
+    </div>
+  </section>
+
+  <section id="lokasi" class="location">
+    <div class="wrap">
+      <div class="loc-info">
+        <div class="head">
+          <div class="kicker">Lokasi</div>
+          <h2 class="title">Kunjungi kami di Jalan Pahlawan</h2>
+        </div>
+        <dl class="dl">
+          <div><dt>Alamat</dt><dd>Jl. Pahlawan No.75, RT.003/RW.007, Duren Jaya, Kec. Bekasi Timur, Kota Bekasi, Jawa Barat 17111</dd></div>
+          <div><dt>Telepon</dt><dd class="nums">0821-1111-2310</dd></div>
+          <div><dt>Kode Plus Google</dt><dd>Q28H+M9 Duren Jaya, Kota Bekasi</dd></div>
+        </dl>
+      </div>
+      <div class="loc-panel">
+        <svg width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="Ilustrasi jalan menuju klinik">
+          <path d="M0 112 H140 L190 70 H400" stroke="#1C6469" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M0 112 H140 L190 70 H400" stroke="#0A3F44" stroke-width="2" stroke-dasharray="10 12" fill="none"></path>
+          <path d="M300 18c-14 0-24 10-24 23 0 17 24 38 24 38s24-21 24-38c0-13-10-23-24-23z" fill="#F2B84B"></path>
+          <path d="M300 30v22M289 41h22" stroke="#0A3F44" stroke-width="5" stroke-linecap="round"></path>
+          <ellipse cx="300" cy="86" rx="14" ry="4" fill="#06292D"></ellipse>
+        </svg>
+        <div class="loc-action">
+          <h3>Buka rute langsung dari lokasi Anda</h3>
+          <div class="coords">-6.2332838, 107.0283894</div>
+          <a class="btn btn-amber" href="https://www.google.com/maps/place/Klinik+Pratama+Paraqeis+Medika/@-6.2332838,107.0258145,17z" target="_blank" rel="noopener">Buka di Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div class="foot-col first">
+        <div class="foot-brand">
+          <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#F2B84B"></rect><path d="M20 10v20M10 20h20" stroke="#06292D" stroke-width="5" stroke-linecap="round" fill="none"></path></svg>
+          Klinik Pratama Paraqeis Medika
+        </div>
+        <p style="max-width:340px">Klinik umum di Duren Jaya, Bekasi Timur, untuk pemeriksaan kesehatan anak sampai lansia.</p>
+      </div>
+      <div class="foot-col">
+        <strong>Kontak</strong>
+        <span>Jl. Pahlawan No.75, RT.003/RW.007, Duren Jaya, Bekasi Timur 17111</span>
+        <span class="nums">0821-1111-2310</span>
+      </div>
+      <div class="foot-col nums">
+        <strong>Jam praktik</strong>
+        <span>Senin–Kamis, Sabtu: 07.00–12.00 dan 15.30–21.00</span>
+        <span>Jumat: 07.00–11.30 dan 15.30–21.00</span>
+        <span>Minggu: tutup</span>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 Klinik Pratama Paraqeis Medika</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var START = 420, SPAN = 840;
+  var week = [[420, 720], [930, 1260]];
+  var friday = [[420, 690], [930, 1260]];
+  var days = [
+    { name: 'Minggu', s: [] },
+    { name: 'Senin', s: week },
+    { name: 'Selasa', s: week },
+    { name: 'Rabu', s: week },
+    { name: 'Kamis', s: week },
+    { name: 'Jumat', s: friday },
+    { name: 'Sabtu', s: week }
+  ];
+  var order = [1, 2, 3, 4, 5, 6, 0];
+
+  function pct(m) { return ((m - START) / SPAN) * 100; }
+  function pad(n) { return n < 10 ? '0' + n : String(n); }
+  function fmt(m) { return pad(Math.floor(m / 60)) + '.' + pad(m % 60); }
+  function timesText(s) {
+    return s.length ? s.map(function (x) { return fmt(x[0]) + '–' + fmt(x[1]); }).join(' · ') : 'Tutup';
+  }
+
+  function jakartaNow() {
+    try {
+      var parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Jakarta', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+      }).formatToParts(new Date());
+      var get = function (t) { return parts.filter(function (p) { return p.type === t; })[0].value; };
+      var map = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+      return { day: map[get('weekday')], min: parseInt(get('hour'), 10) * 60 + parseInt(get('minute'), 10) };
+    } catch (e) {
+      var d = new Date();
+      return { day: d.getDay(), min: d.getHours() * 60 + d.getMinutes() };
+    }
+  }
+
+  function fillTrack(track, sessions, nowMin, showMarker) {
+    track.textContent = '';
+    sessions.forEach(function (x) {
+      var seg = document.createElement('div');
+      seg.className = 'seg';
+      seg.style.left = pct(x[0]) + '%';
+      seg.style.width = (pct(x[1]) - pct(x[0])) + '%';
+      track.appendChild(seg);
+    });
+    if (showMarker) {
+      var m = document.createElement('div');
+      m.className = 'now-marker';
+      m.style.left = pct(nowMin) + '%';
+      track.appendChild(m);
+    }
+  }
+
+  function render() {
+    var now = jakartaNow();
+    var inRange = now.min >= START && now.min <= START + SPAN;
+    var today = days[now.day];
+
+    var openNow = null;
+    today.s.forEach(function (x) { if (now.min >= x[0] && now.min < x[1]) openNow = x; });
+
+    var detail = '';
+    if (openNow) {
+      detail = 'Praktik berlangsung sampai pukul ' + fmt(openNow[1]) + '.';
+    } else {
+      var later = today.s.filter(function (x) { return x[0] > now.min; })[0];
+      if (later) {
+        detail = 'Sesi berikutnya dimulai pukul ' + fmt(later[0]) + '.';
+      } else {
+        for (var d = 1; d <= 7; d++) {
+          var idx = (now.day + d) % 7;
+          if (days[idx].s.length) {
+            detail = 'Buka lagi ' + (d === 1 ? 'besok' : days[idx].name) + ' pukul ' + fmt(days[idx].s[0][0]) + '.';
+            break;
+          }
+        }
+      }
+    }
+
+    document.getElementById('today-name').textContent = today.name;
+    document.getElementById('today-times').textContent = timesText(today.s);
+    var pill = document.getElementById('status-pill');
+    pill.textContent = openNow ? 'Buka sekarang' : 'Tutup';
+    pill.className = 'status ' + (openNow ? 'open' : 'closed');
+    document.getElementById('status-detail').textContent = detail;
+    fillTrack(document.getElementById('today-track'), today.s, now.min, inRange);
+
+    var list = document.getElementById('hours-list');
+    list.textContent = '';
+    order.forEach(function (i) {
+      var day = days[i];
+      var isToday = i === now.day;
+
+      var row = document.createElement('div');
+      row.className = 'row' + (isToday ? ' today' : '');
+
+      var name = document.createElement('div');
+      name.className = 'day';
+      name.textContent = day.name;
+
+      var bar = document.createElement('div');
+      bar.className = 'bar';
+      var track = document.createElement('div');
+      track.className = 'track thin';
+      bar.appendChild(track);
+      fillTrack(track, day.s, now.min, isToday && inRange);
+
+      var time = document.createElement('div');
+      time.className = 'time';
+      time.textContent = timesText(day.s);
+
+      row.appendChild(name);
+      row.appendChild(bar);
+      row.appendChild(time);
+      list.appendChild(row);
+    });
+  }
+
+  render();
+  setInterval(render, 60000);
+})();
+</script>
+</body>
+</html>
