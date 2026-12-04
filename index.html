@@ -131,6 +131,33 @@ h2.title{font-family:var(--display);font-weight:600;font-size:clamp(30px,4vw,40p
 .card h3{font-family:var(--display);font-weight:600;font-size:24px}
 .card p{color:var(--muted)}
 
+/* Doctors */
+.doctors{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.doctors .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;gap:44px}
+.doc-grid{display:flex;flex-wrap:wrap;gap:24px}
+.doc{flex:1 1 440px;min-width:0;border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:20px;border:1px solid var(--line)}
+.doc.gp{background:#EEF6F4}
+.doc.aes{background:#FFF6E2;border-color:#F1DDB0}
+.doc-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.mono{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:22px;color:#fff}
+.gp .mono{background:var(--teal)}
+.aes .mono{background:#8A5A00}
+.role{padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.04em}
+.gp .role{background:#CFE8E4;color:#0A4F52}
+.aes .role{background:#F9E2AE;color:#6B4400}
+.doc h3{font-family:var(--display);font-weight:600;font-size:30px;line-height:1.15}
+.doc .lead{color:var(--muted-2)}
+.doc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.doc li{display:flex;gap:10px;align-items:flex-start}
+.doc li svg{flex:none;margin-top:3px}
+.doc .btn{margin-top:auto;align-self:flex-start}
+.btn-outline{border:1.5px solid var(--teal);color:var(--teal-deep);background:transparent}
+.btn-outline:hover{background:rgba(14,106,109,.08)}
+.pick{display:flex;flex-wrap:wrap;gap:16px 40px;padding:24px 28px;border-radius:16px;background:var(--ground);border:1px solid var(--line)}
+.pick div{flex:1 1 260px;min-width:0}
+.pick strong{display:block;font-family:var(--display);font-size:18px;font-weight:600}
+.pick span{color:var(--muted)}
+
 /* Hours */
 .hours{background:var(--band)}
 .hours .wrap{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-start;padding-top:88px;padding-bottom:88px}
@@ -199,6 +226,7 @@ h2.title{font-family:var(--display);font-weight:600;font-size:clamp(30px,4vw,40p
     </a>
     <nav class="nav" aria-label="Menu utama">
       <a class="link" href="#layanan">Layanan</a>
+      <a class="link" href="#dokter">Dokter</a>
       <a class="link" href="#jam">Jam praktik</a>
       <a class="link" href="#lokasi">Lokasi</a>
       <a class="btn btn-amber btn-sm" href="https://wa.me/6282111112310?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Klinik%20Paraqeis%20Medika." target="_blank" rel="noopener" aria-label="Chat WhatsApp ke 0821-1111-2310">0821-1111-2310</a>
@@ -274,6 +302,53 @@ h2.title{font-family:var(--display);font-weight:600;font-size:clamp(30px,4vw,40p
         <h3>Orang tua dan lansia</h3>
         <p>Pemeriksaan dan konsultasi untuk keluhan yang sering dialami di usia lanjut.</p>
       </article>
+    </div>
+  </section>
+
+  <section id="dokter" class="doctors">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Dokter</div>
+        <h2 class="title">Dua dokter, dua keahlian</h2>
+        <p>Pilih dokter sesuai kebutuhan Anda. Jadwal praktik masing-masing dokter bisa ditanyakan lewat WhatsApp.</p>
+      </div>
+      <div class="doc-grid">
+        <article class="doc gp">
+          <div class="doc-top">
+            <div class="mono" aria-hidden="true">AR</div>
+            <span class="role">Dokter umum</span>
+          </div>
+          <div>
+            <h3>dr. Ahmad Roziqin</h3>
+            <p class="lead" style="margin-top:8px">Memeriksa keluhan kesehatan pasien dari anak kecil sampai orang tua.</p>
+          </div>
+          <ul>
+            <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#0E6A6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"></path></svg><span>Pemeriksaan dan konsultasi umum</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#0E6A6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"></path></svg><span>Kesehatan anak</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#0E6A6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"></path></svg><span>Pemeriksaan untuk orang tua dan lansia</span></li>
+          </ul>
+          <a class="btn btn-outline" href="https://wa.me/6282111112310?text=Halo%2C%20saya%20ingin%20menanyakan%20jadwal%20dr.%20Ahmad%20Roziqin." target="_blank" rel="noopener">Tanya jadwal dr. Ahmad</a>
+        </article>
+        <article class="doc aes">
+          <div class="doc-top">
+            <div class="mono" aria-hidden="true">WP</div>
+            <span class="role">Dokter kecantikan</span>
+          </div>
+          <div>
+            <h3>dr. Wulan Paramitha</h3>
+            <p class="lead" style="margin-top:8px">Melayani konsultasi dan perawatan kecantikan.</p>
+          </div>
+          <ul>
+            <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#8A5A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"></path></svg><span>Konsultasi kecantikan</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#8A5A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"></path></svg><span>Perawatan kecantikan sesuai kebutuhan pasien</span></li>
+          </ul>
+          <a class="btn btn-outline" href="https://wa.me/6282111112310?text=Halo%2C%20saya%20ingin%20menanyakan%20jadwal%20dr.%20Wulan%20Paramitha." target="_blank" rel="noopener">Tanya jadwal dr. Wulan</a>
+        </article>
+      </div>
+      <div class="pick">
+        <div><strong>Keluhan kesehatan atau pemeriksaan umum</strong><span>Pilih dokter umum, dr. Ahmad Roziqin.</span></div>
+        <div><strong>Konsultasi atau perawatan kecantikan</strong><span>Pilih dokter kecantikan, dr. Wulan Paramitha.</span></div>
+      </div>
     </div>
   </section>
 
