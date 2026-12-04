@@ -25,6 +25,7 @@
 <style>
 :root{--ink:#10282C;--muted:#52696D;--bg:#F4F8F8;--line:#DCE7E7;--pri:#0E6A6D;--deep:#0A3F44;--dark:#06292D;--amber:#F2B84B;--mint:#E2F1EF;--sand:#FCEBC8;--f:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
@@ -116,6 +117,24 @@ h2{font-size:clamp(26px,5vw,38px);line-height:1.15;font-weight:800;letter-spacin
 .none{margin-top:20px;padding:24px;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:16px;color:var(--muted)}
 @media(min-width:760px){.fl{flex-direction:row;align-items:center;justify-content:space-between}.tabs{margin:0;padding:0;overflow:visible}.docs{grid-template-columns:repeat(2,1fr);gap:20px}.d{padding:28px}.d .btn{width:auto;align-self:flex-start}.ph{width:104px;height:120px}}
 
+/* Pendaftaran */
+.rform{margin-top:28px;max-width:720px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;gap:14px}
+.g2{display:grid;gap:14px}
+.lb{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:var(--muted)}
+textarea.field{padding:12px 14px;line-height:1.5;resize:vertical}
+.ck{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted);line-height:1.5}
+.ck input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--pri)}
+.err{color:#B42318;font-size:14px;font-weight:600;min-height:0}
+.note{font-size:13px;color:var(--muted)}
+.tk{margin-top:28px;max-width:720px;background:var(--deep);color:#fff;border-radius:20px;padding:28px 22px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.tk small{font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9CCBC8}
+.tk strong{font-size:clamp(34px,10vw,52px);line-height:1.1;font-weight:800;letter-spacing:.04em;color:var(--amber)}
+.tk p{color:#CBE4E2;font-size:15px}
+.tk .tkn{font-size:13px;max-width:420px;margin-top:6px}
+.tka{display:flex;flex-direction:column;gap:10px;width:100%;max-width:360px;margin-top:12px}
+.tg{background:rgba(255,255,255,.12);color:#fff}.tg:hover{background:rgba(255,255,255,.2)}
+@media(min-width:760px){.rform{padding:32px}.g2{grid-template-columns:1fr 1fr}.tk{padding:36px}.tka{flex-direction:row;max-width:none;justify-content:center;width:auto}}
+
 /* Hours */
 .hrs{display:grid;gap:24px;margin-top:28px}
 .live{padding:22px;border-radius:20px;background:var(--deep);color:#fff;display:flex;flex-direction:column;gap:6px}
@@ -167,8 +186,8 @@ footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#atas"><img src="logo2.jpg" alt="Logo Klinik Pratama Paraqeis Medika" width="100" height="49"><b>Klinik Pratama<br>Paraqeis Medika</b></a>
-    <nav class="nav" aria-label="Menu utama"><a href="#layanan">Layanan</a><a href="#dokter">Dokter</a><a href="#jam">Jadwal</a><a href="#lokasi">Lokasi</a></nav>
-    <a class="btn btn-a" href="https://wa.me/6282111112310?text=Halo%20Admin%20Klinik%20Pratama%20Paraqeis%20Medika%2C%20saya%20ingin%20mendaftar%20pemeriksaan." target="_blank" rel="noopener">Daftar via WhatsApp</a>
+    <nav class="nav" aria-label="Menu utama"><a href="#layanan">Layanan</a><a href="#dokter">Dokter</a><a href="#daftar">Pendaftaran</a><a href="#jam">Jadwal</a><a href="#lokasi">Lokasi</a></nav>
+    <a class="btn btn-a" href="#daftar">Daftar online</a>
   </div>
 </header>
 
@@ -192,7 +211,7 @@ footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
       </form>
       <div class="quick">
         <a class="q" href="#jam"><span><svg viewBox="0 0 24 24" fill="none" stroke="#0E6A6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></span>Jadwal praktik</a>
-        <a class="q" href="https://wa.me/6282111112310?text=Halo%20Admin%20Klinik%20Pratama%20Paraqeis%20Medika%2C%20saya%20ingin%20mendaftar%20pemeriksaan." target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="none" stroke="#8A5A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span>Pendaftaran</a>
+        <a class="q" href="#daftar"><span><svg viewBox="0 0 24 24" fill="none" stroke="#8A5A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span>Pendaftaran</a>
         <a class="q" href="#layanan"><span><svg viewBox="0 0 24 24" fill="none" stroke="#0E6A6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/><circle cx="12" cy="12" r="9"/></svg></span>Layanan</a>
         <a class="q" href="#lokasi"><span><svg viewBox="0 0 24 24" fill="none" stroke="#0E6A6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Lokasi &amp; rute</a>
       </div>
@@ -237,6 +256,33 @@ footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
     <div class="none" id="none" hidden>Dokter tidak ditemukan. Silakan gunakan kata kunci lain atau pilih “Semua”.</div>
   </div></section>
 
+  <section id="daftar" class="sec"><div class="wrap">
+    <div class="kick">Pendaftaran online</div><h2>Daftar online dan dapatkan nomor pendaftaran</h2>
+    <p class="lead">Isi data berikut untuk memperoleh nomor pendaftaran. Tunjukkan nomor tersebut kepada petugas saat tiba di klinik.</p>
+    <form id="rf" class="rform" novalidate>
+      <div class="g2">
+        <label class="lb">Layanan<select class="field" id="rl"><option value="umum">Dokter umum</option><option value="kecantikan">Dokter kecantikan</option></select></label>
+        <label class="lb">Tanggal kunjungan<select class="field" id="rd"></select></label>
+      </div>
+      <label class="lb">Sesi praktik<select class="field" id="rs"></select></label>
+      <div class="g2">
+        <label class="lb">Nama lengkap<input class="field" id="rn" autocomplete="name" maxlength="80" placeholder="Sesuai identitas"></label>
+        <label class="lb">Nomor WhatsApp<input class="field" id="rh" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxxxx"></label>
+      </div>
+      <label class="lb">Keluhan singkat (opsional)<textarea class="field" id="rk" rows="3" maxlength="200" placeholder="Contoh: demam sejak dua hari"></textarea></label>
+      <input id="rt" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <label class="ck"><input type="checkbox" id="rc"><span>Saya menyetujui data di atas digunakan klinik untuk keperluan pendaftaran dan konfirmasi kunjungan.</span></label>
+      <div class="err" id="re" role="alert"></div>
+      <button class="btn btn-p" id="rb" type="submit">Dapatkan nomor pendaftaran</button>
+      <p class="note">Nomor pendaftaran berlaku untuk tanggal dan sesi yang dipilih. Petugas dapat menghubungi Anda melalui WhatsApp untuk konfirmasi.</p>
+    </form>
+    <div class="tk" id="tk" hidden aria-live="polite">
+      <small>Nomor pendaftaran Anda</small><strong id="tkn">–</strong><p id="tki"></p><p id="tkl"></p>
+      <div class="tka"><a class="btn btn-a" id="tkw" target="_blank" rel="noopener" href="#">Kirim ke WhatsApp klinik</a><button class="btn tg" id="tkr" type="button">Daftar lagi</button></div>
+      <p class="tkn">Tunjukkan nomor ini kepada petugas saat tiba di klinik. Disarankan menyimpan tangkapan layar halaman ini.</p>
+    </div>
+  </div></section>
+
   <section id="jam" class="sec"><div class="wrap">
     <div class="kick">Jadwal praktik</div><h2>Dua sesi praktik setiap hari</h2>
     <p class="lead">Klinik melayani pasien pada sesi pagi dan sore. Pada hari Jumat, sesi pagi berakhir lebih awal, yaitu pukul 11.30. Klinik tidak beroperasi pada hari Minggu.</p>
@@ -277,7 +323,7 @@ footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
   <a href="#atas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
   <a href="#dokter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c0-4.5 3.4-7.5 7.5-7.5s7.5 3 7.5 7.5"/></svg>Dokter</a>
   <a href="#jam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Jadwal</a>
-  <a class="wa" href="https://wa.me/6282111112310?text=Halo%20Admin%20Klinik%20Pratama%20Paraqeis%20Medika%2C%20saya%20ingin%20mendaftar%20pemeriksaan." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="wa" href="#daftar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11h6M9 15h4"/></svg>Daftar</a>
 </nav>
 
 <script>
@@ -328,6 +374,59 @@ footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
     $('dokter').scrollIntoView({behavior:'smooth'});
   });
   $('hc').addEventListener('change',function(){cat=this.value;apply()});
+})();
+
+// ===== Pendaftaran online =====
+// Tempel URL Web App Google Apps Script di bawah ini (lihat panduan). Jika kosong, pendaftaran dialihkan ke WhatsApp.
+var REG_URL='';
+(function(){
+  var NM=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'],BL=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+  var SL={pagi:'Pagi',sore:'Sore'},LL={umum:'Dokter umum',kecantikan:'Dokter kecantikan'};
+  var $=function(i){return document.getElementById(i)};
+  var pad=function(n){return n<10?'0'+n:''+n};
+  var dt=$('rd'),se=$('rs'),er=$('re'),bt=$('rb');
+  function jk(){var g={};new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jakarta',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){g[x.type]=x.value});return{y:+g.year,m:+g.month,d:+g.day,min:+g.hour*60+ +g.minute}}
+  var days=[];
+  (function(){var t=jk(),b=Date.UTC(t.y,t.m-1,t.d);
+    for(var i=0;i<10&&days.length<7;i++){var x=new Date(b+i*864e5),w=x.getUTCDay();if(!w)continue;
+      var end={pagi:w===5?690:720,sore:1260},s=[];
+      ['pagi','sore'].forEach(function(k){if(i>0||t.min<end[k])s.push({k:k,l:SL[k]+' ('+(k==='sore'?'15.30–21.00':w===5?'07.00–11.30':'07.00–12.00')+')'})});
+      if(!s.length)continue;
+      days.push({v:x.getUTCFullYear()+'-'+pad(x.getUTCMonth()+1)+'-'+pad(x.getUTCDate()),s:s,t:NM[w]+', '+x.getUTCDate()+' '+BL[x.getUTCMonth()]+' '+x.getUTCFullYear()})}})();
+  function opt(sel,v,t){var o=document.createElement('option');o.value=v;o.textContent=t;sel.appendChild(o)}
+  days.forEach(function(d){opt(dt,d.v,d.t)});
+  function ses(){se.textContent='';days[dt.selectedIndex].s.forEach(function(x){opt(se,x.k,x.l)})}
+  dt.addEventListener('change',ses);ses();
+  function fail(m){er.textContent=m;er.style.minHeight='20px';bt.disabled=false;bt.textContent='Dapatkan nomor pendaftaran'}
+  function dtLabel(v){return days.filter(function(d){return d.v===v})[0].t}
+  $('rf').addEventListener('submit',function(e){
+    e.preventDefault();er.textContent='';
+    if($('rt').value)return;
+    var nm=$('rn').value.trim().replace(/\s+/g,' '),hp=$('rh').value.replace(/\D/g,'');
+    if(hp.charAt(0)==='0')hp='62'+hp.slice(1);
+    if(nm.length<3)return fail('Mohon isi nama lengkap.');
+    if(!/^628\d{7,12}$/.test(hp))return fail('Nomor WhatsApp tidak valid. Contoh: 0821xxxxxxxx.');
+    if(!$('rc').checked)return fail('Mohon centang persetujuan penggunaan data.');
+    var p={layanan:$('rl').value,tanggal:dt.value,sesi:se.value,nama:nm,hp:hp,keluhan:$('rk').value.trim().slice(0,200)};
+    var info=LL[p.layanan]+' · '+dtLabel(p.tanggal)+' · Sesi '+SL[p.sesi].toLowerCase();
+    var base='Halo Admin Klinik Pratama Paraqeis Medika, ';
+    if(!REG_URL){
+      window.open('https://wa.me/6282111112310?text='+encodeURIComponent(base+'saya ingin mendaftar.\nNama: '+nm+'\nLayanan: '+LL[p.layanan]+'\nTanggal: '+dtLabel(p.tanggal)+'\nSesi: '+SL[p.sesi]+(p.keluhan?'\nKeluhan: '+p.keluhan:'')),'_blank');
+      return;
+    }
+    bt.disabled=true;bt.textContent='Memproses…';
+    fetch(REG_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)})
+      .then(function(r){return r.json()})
+      .then(function(j){
+        if(!j.ok)return fail(j.error||'Pendaftaran gagal. Silakan coba lagi.');
+        $('tkn').textContent=j.nomor;$('tki').textContent=info;$('tkl').textContent='a.n. '+nm;
+        $('tkw').href='https://wa.me/6282111112310?text='+encodeURIComponent(base+'saya sudah mendaftar online.\nNomor pendaftaran: '+j.nomor+'\nNama: '+nm+'\n'+info);
+        $('rf').hidden=true;$('tk').hidden=false;bt.disabled=false;bt.textContent='Dapatkan nomor pendaftaran';
+        $('tk').scrollIntoView({behavior:'smooth',block:'center'});
+      })
+      .catch(function(){fail('Koneksi bermasalah. Silakan coba lagi atau daftar melalui WhatsApp.')});
+  });
+  $('tkr').addEventListener('click',function(){$('tk').hidden=true;$('rf').hidden=false;$('rf').reset();ses();$('daftar').scrollIntoView({behavior:'smooth'})});
 })();
 </script>
 </body>
